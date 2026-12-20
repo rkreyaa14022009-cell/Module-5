@@ -21,9 +21,20 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+class Demo:
 
+  def __init__(self):
+    self.status = "Alive"
+    print("Object created. Status:", self.status)
+
+  def __del__(self):
+    print("Object is being destroyed.")
+
+
+obj = Demo()
+del obj
 ## 🧪 Output
-
+Object created. Status: Alive
+Object is being destroyed.
 ## Result
-
+The Python program created an instance obj of class Demo with status = "Alive" via __init__, and then invoked __del__ when obj was deleted with del obj.
